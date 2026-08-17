@@ -1,0 +1,5 @@
+environment: prod
+log_level: warning
+max_connections: 200
+feature_flags:
+  new_dashboard: false

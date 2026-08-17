@@ -1,0 +1,5 @@
+environment: dev
+log_level: debug
+max_connections: 10
+feature_flags:
+  new_dashboard: true
