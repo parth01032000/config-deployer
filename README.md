@@ -64,7 +64,7 @@ Requires: Docker, `kind`, `kubectl`, Terraform, Python 3.11+.
 kind create cluster --name config-deployer-prep
 
 # Validate configs
-pip install pyyaml
+pip install pyyaml prometheus-client
 python3 app/config_validator.py configs/dev/app-config.yaml
 
 # Build and load the image
@@ -96,4 +96,3 @@ Python · Terraform (Kubernetes provider) · Docker · Kubernetes (`kind`) · Gi
 
 
 
-Claude is AI and can make mistakes. Please double-check responses.
